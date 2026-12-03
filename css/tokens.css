@@ -1,0 +1,55 @@
+/* ==========================================================================
+   Chahat Interiors Tiles & Granite — Design System Tokens
+   Modeled after DEV.UN Architectural Minimalist Reference
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --color-ink: #141414;
+  --color-ink-muted: #524F4A;
+  --color-espresso: #51372A;
+  --color-gold: #D9BC72;
+  --color-gold-hover: #C5A658;
+  --color-canvas: #FFFFFF;
+  --color-surface-subtle: #FAF8F5;
+  --color-wire: #C8C3BC;
+  --color-wire-soft: #E5E1DA;
+  --color-white: #FFFFFF;
+  --color-white-muted: rgba(255, 255, 255, 0.84);
+  --color-white-wire: rgba(255, 255, 255, 0.28);
+  --color-hero-scrim-left: rgba(20, 20, 20, 0.56);
+  --color-hero-scrim-mid: rgba(20, 20, 20, 0.24);
+  --color-hero-scrim-right: rgba(20, 20, 20, 0.34);
+  --color-cta-scrim: rgba(20, 20, 20, 0.38);
+  --color-carousel-btn: rgba(20, 20, 20, 0.58);
+
+  /* Typography */
+  --font-sans: 'Helvetica Neue', Helvetica, 'Plus Jakarta Sans', Arial, sans-serif;
+  --font-script: 'Caveat', cursive;
+
+  /* Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-section: clamp(2.35rem, 4.7vw, 4.35rem);
+  --text-hero: clamp(2.85rem, 6.2vw, 5.75rem);
+  --text-stat: clamp(2.5rem, 4.2vw, 3.85rem);
+  --text-index: clamp(3rem, 5vw, 4.6rem);
+  --text-cta-display: clamp(2.25rem, 4.6vw, 4.25rem);
+
+  /* Layout & Architectural Geometry */
+  --container-max: 1440px;
+  --gutter-x: clamp(20px, 5vw, 96px);
+  --section-py: clamp(72px, 7.5vw, 124px);
+  --frame-offset: clamp(14px, 1.6vw, 24px);
+  --collage-gap: 4px;
+  --chamfer-cut: 14px;
+  --nav-height: 88px;
+
+  /* Motion */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-reveal: 750ms;
+  --duration-fast: 220ms;
+}
